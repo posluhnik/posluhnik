@@ -34,7 +34,7 @@
 </h2>
 <div align="center">
  <a href="https://www.youtube.com">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,postgres,docker,git,unity,py,html,css,js&theme=dark" alt="My Skills">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,postgres,docker,git,unity,py,html,css,js,tsx,ts,vite&theme=dark" alt="My Skills">
  </a>
 </div>
 
